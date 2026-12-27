@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Workspace version="1.0">
+  <FileRef location="group:../../../ProjectsGitHub/ManifoldWorkbench/ManifoldWorkbench.xcodeproj"/>
+  <FileRef location="group:../../../ProjectsGitHub/MorphoVu/MorphoVu.xcodeproj"/>
+  <FileRef location="group:../../../ProjectsGitHub/VisuSig/VisuSig.xcodeproj"/>
+  <FileRef location="group:../../ManifoldCore"/>
+  <FileRef location="group:.."/>
+</Workspace>

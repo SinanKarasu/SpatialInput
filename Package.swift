@@ -10,9 +10,11 @@ let package = Package(
     ],
     products: [
         .library(name: "SpatialInput", targets: ["SpatialInput"]),
+        .library(name: "SpatialInputRealityKit", targets: ["SpatialInputRealityKit"]),
     ],
     targets: [
         .target(name: "SpatialInput"),
+        .target(name: "SpatialInputRealityKit", dependencies: ["SpatialInput"]),
         .testTarget(name: "SpatialInputTests", dependencies: ["SpatialInput"]),
     ]
 )

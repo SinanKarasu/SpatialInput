@@ -17,3 +17,12 @@ Logitech Muse
 
 This keeps hardware lifecycle and coordinate acquisition separate from the
 semantic model being explored.
+
+## Apple-framework integration
+
+The optional `SpatialInputRealityKit` product provides `SpatialStylusSession`,
+`SpatialProbeController`, and `SpatialProbeReadout` for native Muse input and
+geometry probing. Core consumers need not import RealityKit or GameController.
+
+See [Integration](Docs/Integration.md) for source research, app wiring, device
+validation, coordinate contracts, and current distribution limits. MIT licensed.
